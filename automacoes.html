@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#070D1A">
 <title>Automações · Thiago Silva</title>
 <meta name="description" content="Automações de WhatsApp com n8n: relatório de grupos, cobranças em alta escala e gestão de tarefas com análise de gargalos.">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -105,6 +105,56 @@ a{color:#e3e4e8;text-decoration:none}
   .case h2{font-size:28px;line-height:1.18}
   .final h2{font-size:32px}
 }
+/* ===== identidade nova: marinho + prata (igual à página principal) ===== */
+:root{--ac:#C7D2E3;--ac-l:#E6ECF5;--ac-d:#7F8FA8;--glow:rgba(199,210,227,.28);--card:#141414;--line:rgba(255,255,255,.14);--line-soft:rgba(255,255,255,.07)}
+:focus-visible{outline-color:var(--ac)}
+.mark{background:#0c1220;border-color:rgba(199,210,227,.45)}
+.mark svg{color:var(--ac)}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(199,210,227,.35);border-radius:999px;color:#fff}
+.back:hover{border-color:var(--ac);background:rgba(199,210,227,.1)}
+.intro{background:radial-gradient(60% 80% at 85% 10%,rgba(199,210,227,.16),transparent 70%)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--ac-l);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+.eyebrow::before{content:"";width:28px;height:3px;border-radius:3px;background:var(--ac)}
+.intro h1{font-weight:700}
+.intro h1 em,.final h2 em,.case h2 em{font-style:italic;color:var(--ac)}
+.tools span{border-color:rgba(199,210,227,.35);background:#0c1220}
+.case{border-top-color:rgba(199,210,227,.14)}
+.case:nth-of-type(even){background:var(--surface)}
+.case .n{display:inline-block;color:var(--ac);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.case h2{font-weight:700}
+.case .pb div{border-top-color:rgba(199,210,227,.16)}
+.case .pb .k{color:var(--ac-l)}
+.flow span{background:#0c1220;border-color:rgba(199,210,227,.3)}
+.flow i{color:var(--ac)}
+.mock{background:radial-gradient(rgba(220,222,230,.05) 1px,transparent 1px) 0 0/18px 18px,#0b0b0d;border:1px solid rgba(220,222,230,.16);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.mock .bar{border-bottom:0;position:relative;margin:-20px -20px 16px;padding:16px 20px;background:linear-gradient(180deg,#2b2c31,#16171a);border-radius:22px 22px 0 0}
+.mock .bar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,var(--ac),transparent)}
+.mock .av{background:#0b0b0d;border:1.5px solid rgba(220,222,230,.35);color:#fff}
+.bubble{background:linear-gradient(180deg,#2a2b30,#222327);border:1px solid rgba(220,222,230,.12);border-radius:4px 18px 18px 18px;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.bubble .t{color:#9a9ba3}
+.kpis div{background:#0c1220;border:1px solid rgba(199,210,227,.22)}
+.kpis b{color:var(--ac)}
+.row .trk{background:#1c1c20}
+.row .fill{background:#5c5e66}
+.row.hot .fill{background:linear-gradient(90deg,var(--ac-d),var(--ac))}
+.row.hot span:first-child,.row.hot b{color:var(--ac-l)}
+.flag{background:rgba(199,210,227,.12);border-color:rgba(199,210,227,.5);color:#fff}
+.quote{background:linear-gradient(180deg,#0c1220,#06080d 70%);border:1px solid rgba(199,210,227,.22);border-left:4px solid var(--ac)}
+.quote .av{background:var(--ac);border:0;color:#fff}
+.final{background:radial-gradient(60% 80% at 50% 0%,rgba(199,210,227,.16),transparent 70%),var(--bg);border-top-color:rgba(199,210,227,.14)}
+.btn{background:linear-gradient(180deg,#DDE4EF,var(--ac));color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.18) inset,0 10px 30px var(--glow);text-transform:uppercase;letter-spacing:.02em;font-weight:700;font-size:16px;min-height:52px}
+.btn:hover{background:linear-gradient(180deg,#E6ECF5,#DDE4EF)}
+.final{padding-bottom:calc(clamp(64px,10vw,112px) + env(safe-area-inset-bottom,0px))}
+/* ===== marinho + prata ===== */
+:root{--bg:#070D1A!important;--surface:#0B1424!important;--card:#0E1830!important}
+body{background:#070D1A!important}
+.v5-hero,.final,.intro,.top{background-color:#070D1A!important}
+.sec.alt,.case:nth-of-type(even){background:#0B1424!important}
+.btn,.btn.wa,.wa-foot .btn,.more-btn,.case-all,.float{background:linear-gradient(180deg,#F4F7FB,#C7D2E3)!important;color:#0A1426!important;box-shadow:0 0 0 1px rgba(255,255,255,.35) inset,0 10px 30px rgba(199,210,227,.18)!important}
+.btn:hover,.btn.wa:hover,.case-all:hover,.float:hover{background:linear-gradient(180deg,#FFFFFF,#DDE4EF)!important}
+.btn svg,.float svg{color:#0A1426}
+.msg.me{background:linear-gradient(180deg,#F4F7FB,#C7D2E3)!important;color:#0A1426!important}
+.v5-hero h1 .hl,.t em,.intro h1 em,.final h2 em,.final h2 span,.win-big,.case-num{color:#DDE4EF!important;-webkit-text-fill-color:#DDE4EF!important;text-shadow:none!important}
 </style>
 </head>
 <body>
@@ -115,7 +165,7 @@ a{color:#e3e4e8;text-decoration:none}
 
 <header class="topbar pad">
   <div class="wrap">
-    <a class="lockup" href="./" aria-label="Thiago Silva, página inicial"><span class="mark" aria-hidden="true">ts<svg><use href="#ar"/></svg></span><span class="logo"><span class="l1">thiago</span><span class="l2">silva</span></span></a>
+    <a class="lockup" href="./" aria-label="Thiago Silva, página inicial"><span class="mark" aria-hidden="true">ts<svg><use href="#ar"/></svg></span></a>
     <a class="back" href="./">← Voltar</a>
   </div>
 </header>
@@ -124,7 +174,7 @@ a{color:#e3e4e8;text-decoration:none}
 <section class="intro pad">
   <div class="wrap">
     <p class="eyebrow">Automações</p>
-    <h1>O trabalho repetitivo, rodando sozinho.</h1>
+    <h1>O trabalho repetitivo, <em>rodando sozinho.</em></h1>
     <p>Três automações que eu já montei e coloquei para funcionar. Menos tempo no celular, nada esquecido.</p>
     <div class="tools"><span>n8n</span><span>WhatsApp</span><span>Grupos em alta escala</span><span>Relatórios automáticos</span></div>
   </div>
@@ -220,15 +270,12 @@ a{color:#e3e4e8;text-decoration:none}
 
 <section class="final pad">
   <div class="wrap">
-    <h2>Quer isso rodando no seu negócio?</h2>
+    <h2>Quer isso rodando <em>no seu negócio?</em></h2>
     <p>Me conta o que você faz na mão hoje.</p>
     <a class="btn" href="https://wa.me/5511995614528?text=Ol%C3%A1%2C%20Thiago!%20Vi%20suas%20automa%C3%A7%C3%B5es%20e%20quero%20automatizar%20meu%20neg%C3%B3cio.%20Podemos%20conversar%3F" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>
   </div>
 </section>
 </main>
 
-<footer class="foot pad">
-  <div class="wrap"><span>Thiago Silva · mídia paga e automação</span><a href="https://www.linkedin.com/in/thiago-silva-moscaritolo-0b927326a" target="_blank" rel="noopener">LinkedIn</a></div>
-</footer>
 </body>
 </html>
