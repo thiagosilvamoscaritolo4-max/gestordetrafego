@@ -145,6 +145,10 @@ a{color:#e3e4e8;text-decoration:none}
 .btn{background:linear-gradient(180deg,#FB923C,var(--ac));color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.18) inset,0 10px 30px var(--glow);text-transform:uppercase;letter-spacing:.02em;font-weight:700;font-size:16px;min-height:52px}
 .btn:hover{background:linear-gradient(180deg,#FDBA74,#FB923C)}
 .final{padding-bottom:calc(clamp(64px,10vw,112px) + env(safe-area-inset-bottom,0px))}
+.case.destaque{background:radial-gradient(55% 70% at 80% 40%,rgba(249,115,22,.10),transparent 70%),var(--bg)}
+.case.destaque .mock{border-color:rgba(249,115,22,.45);box-shadow:0 20px 50px rgba(0,0,0,.5),0 0 40px rgba(249,115,22,.12)}
+.case .n .tag{display:inline-block;margin-left:8px;padding:3px 9px;border-radius:999px;background:rgba(249,115,22,.14);border:1px solid rgba(249,115,22,.5);color:var(--ac-l);font-size:11px;letter-spacing:.08em;vertical-align:1px}
+@media (max-width:640px){.flow i{display:none}.flow i+span::before{content:"→ ";color:var(--ac);font-weight:600}}
 </style>
 </head>
 <body>
@@ -165,15 +169,40 @@ a{color:#e3e4e8;text-decoration:none}
   <div class="wrap">
     <p class="eyebrow">Automações</p>
     <h1>O trabalho repetitivo, <em>rodando sozinho.</em></h1>
-    <p>Três automações que eu já montei e coloquei para funcionar. Menos tempo no celular, nada esquecido.</p>
+    <p>Quatro automações que eu já montei e coloquei para funcionar. Menos tempo no celular, nada esquecido.</p>
     <div class="tools"><span>n8n</span><span>WhatsApp</span><span>Grupos em alta escala</span><span>Relatórios automáticos</span></div>
+  </div>
+</section>
+
+<section class="case pad destaque" id="prisma">
+  <div class="wrap grid">
+    <div>
+      <p class="n">Caso 1 <span class="tag">Destaque</span></p>
+      <h2>Prisma: criativos com IA direto no Figma</h2>
+      <div class="pb">
+        <div><span class="k">Problema</span><p>Muitas peças por mês, sem saber em que etapa cada pedido estava, e peças chapadas que não davam para editar.</p></div>
+        <div><span class="k">Solução</span><p>Um painel de etapas no estilo do n8n e um plugin próprio do Figma que monta as peças em camadas editáveis.</p></div>
+        <div><span class="k">Resultado</span><p>Cada pedido tem status, a aprovação acontece num lugar só e um ajuste leva segundos.</p></div>
+      </div>
+      <div class="flow"><span>Pedido</span><i>→</i><span>IA monta</span><i>→</i><span>Aprovação</span><i>→</i><span>Figma</span></div>
+    </div>
+    <div class="mock" aria-label="Exemplo do painel do Prisma">
+      <div class="bar"><span class="av">ts</span><div><b>Prisma · Fluxo de Artes</b><small>projeto em andamento</small></div></div>
+      <div class="chart">
+        <div class="row"><span>Pedido</span><div class="trk"><div class="fill" style="width:100%"></div></div><b class="num">100%</b></div>
+        <div class="row"><span>Referências</span><div class="trk"><div class="fill" style="width:100%"></div></div><b class="num">100%</b></div>
+        <div class="row hot"><span>IA monta</span><div class="trk"><div class="fill" style="width:60%"></div></div><b class="num">60%</b></div>
+        <div class="row"><span>Figma</span><div class="trk"><div class="fill" style="width:0%"></div></div><b class="num">0%</b></div>
+      </div>
+      <p class="ex">Exemplo ilustrativo</p>
+    </div>
   </div>
 </section>
 
 <section class="case pad" id="grupos">
   <div class="wrap grid">
     <div>
-      <p class="n">Caso 1</p>
+      <p class="n">Caso 2</p>
       <h2>Relatório automático de grupos</h2>
       <div class="pb">
         <div><span class="k">Problema</span><p>Muitos grupos de clientes e equipe. No fim do dia, ninguém sabia quem tinha ficado sem resposta.</p></div>
@@ -199,7 +228,7 @@ a{color:#e3e4e8;text-decoration:none}
 <section class="case pad" id="cobrancas">
   <div class="wrap grid">
     <div>
-      <p class="n">Caso 2</p>
+      <p class="n">Caso 3</p>
       <h2>Cobranças e pagamentos em alta escala</h2>
       <div class="pb">
         <div><span class="k">Problema</span><p>Cobrança, link de pagamento e lembrete enviados grupo por grupo, na mão. Horas de trabalho e sempre escapava alguém.</p></div>
@@ -225,7 +254,7 @@ a{color:#e3e4e8;text-decoration:none}
 <section class="case pad" id="tarefas">
   <div class="wrap grid">
     <div>
-      <p class="n">Caso 3</p>
+      <p class="n">Caso 4</p>
       <h2>Gestão de tarefas e análise de gargalos</h2>
       <div class="pb">
         <div><span class="k">Problema</span><p>Tarefas paradas e ninguém sabia em qual etapa o processo travava.</p></div>
